@@ -92,7 +92,7 @@ eightfold-candidate-transformer/
 ├── sample_outputs/        # pre-generated outputs (default schema + custom config)
 ├── configs/               # example runtime config files
 ├── tests/
-│   └── test_pipeline.py  # 10 tests covering normalization, merge, robustness, projection
+│   └── test_pipeline.py  # 12 tests covering normalization, merge, robustness, projection
 └── README.md
 ```
 
